@@ -1,0 +1,143 @@
+# Android Build Variants Setup (Dev vs Prod)
+
+This document explains how to use the dev and prod build variants for the SMS Gateway Android app.
+
+## Overview
+
+The app now supports two build variants:
+- **Dev**: For development and testing
+- **Prod**: For production releases
+
+## Key Differences
+
+| Feature | Dev | Prod |
+|---------|-----|------|
+| Package Name | `com.vernu.sms.dev` | `com.vernu.sms` |
+| App Name | "SMS Gateway (Dev)" | "SMS Gateway" |
+| API Base URL | `https://api-dev.textbee.dev/api/v1/` | `https://api.textbee.dev/api/v1/` |
+| Firebase Config | `app/src/dev/google-services.json` | `app/src/prod/google-services.json` |
+| Version Suffix | `-dev` appended | No suffix |
+
+## Setup Instructions
+
+### 1. Firebase Configuration
+
+#### For Production:
+- The current `google-services.json` has been moved to `app/src/prod/google-services.json`
+- No changes needed if you're already using the production Firebase project
+
+#### For Development:
+- Create a new Firebase project for development
+- Download the `google-services.json` for your dev project
+- **Important**: Make sure the package name in Firebase is set to `com.vernu.sms.dev`
+- Replace the template file at `app/src/dev/google-services.json` with your actual dev configuration
+
+### 2. API Configuration
+
+The API base URLs are now configured via build variants:
+- **Dev**: `https://api-dev.textbee.dev/api/v1/`
+- **Prod**: `https://api.textbee.dev/api/v1/`
+
+To change the dev API URL, edit the `buildConfigField` in `app/build.gradle`:
+```gradle
+dev {
+    buildConfigField "String", "API_BASE_URL", '"https://api-dev.textbee.dev/api/v1/"'
+}
+```
+
+## Channels
+
+A second flavor dimension, `channel`, sets what the build includes. Variant names combine both, for example `prodDirectRelease` or `devStoreDebug`.
+
+| Channel | What it includes |
+|---------|------------------|
+| `direct` (default) | Update check, website links, sticky notification service, QR scanner |
+| `store` | None of these. Settings has an email support link. Limit errors show fixed texts. |
+
+Code that differs per channel lives in `app/src/direct/` and `app/src/store/`. Each file has the same API in both folders, so `app/src/main/` compiles with either. Tests for direct-only code live in `app/src/testDirect/`.
+
+## Building the App
+
+### Using Android Studio:
+1. Open the "Build Variants" panel (View → Tool Windows → Build Variants)
+2. Select the desired variant. Each name is environment, then channel, then build type:
+   - `devDirectDebug` or `devStoreDebug`: development build for debugging
+   - `devDirectRelease` or `devStoreRelease`: development release build
+   - `prodDirectDebug` or `prodStoreDebug`: production build for debugging
+   - `prodDirectRelease` or `prodStoreRelease`: production release build
+
+### Using Command Line:
+```bash
+# Build dev debug
+./gradlew assembleDevDirectDebug assembleDevStoreDebug
+
+# Build dev release
+./gradlew assembleDevDirectRelease assembleDevStoreRelease
+
+# Build prod debug
+./gradlew assembleProdDirectDebug assembleProdStoreDebug
+
+# Build prod release (APKs, and an app bundle of the store channel)
+./gradlew assembleProdDirectRelease assembleProdStoreRelease bundleProdStoreRelease
+```
+
+### Release signing:
+Release builds are signed with the key named by these values:
+
+| Variable | Value |
+|----------|-------|
+| `TEXTBEE_KEYSTORE_PATH` | Path to the keystore file (relative paths start at `android/`, a leading `~` means your home folder) |
+| `TEXTBEE_KEYSTORE_PASSWORD` | Keystore password |
+| `TEXTBEE_KEY_ALIAS` | Key alias |
+| `TEXTBEE_KEY_PASSWORD` | Key password |
+
+Set them as environment variables, or put them in `android/keystore.properties` (same keys, one `KEY=value` per line). That file is gitignored. Environment variables win over the file.
+
+When a value is missing, release packaging stops with an error that names the missing values. Debug builds, unit tests and lint do not need them.
+
+Sign both channels (`direct` and `store`) with the existing release key. A build signed with another key cannot update an installed app. Its certificate SHA-256 digest starts with `280d3c30` and ends with `af733`.
+
+Before you publish a release build, check the certificate:
+
+```bash
+apksigner verify --print-certs app/build/outputs/apk/prodDirect/release/app-prod-direct-release.apk
+apksigner verify --print-certs app/build/outputs/apk/prodStore/release/app-prod-store-release.apk
+```
+
+Each command must print `Signer #1 certificate SHA-256 digest: 280d3c30...af733`. Stop if it prints anything else.
+
+## Installation
+
+Both variants can be installed simultaneously on the same device since they have different package names:
+- Dev app will show as "SMS Gateway (Dev)"
+- Prod app will show as "SMS Gateway"
+
+## Environment Detection
+
+You can detect which environment the app is running in using:
+```java
+if (BuildConfig.ENVIRONMENT.equals("development")) {
+    // Development-specific code
+} else {
+    // Production code
+}
+```
+
+## Important Notes
+
+1. **Different Package Names**: Dev and prod apps are completely separate and can coexist
+2. **Separate Data**: Each variant maintains its own app data and preferences
+3. **Firebase Projects**: Use separate Firebase projects for dev and prod
+4. **API Endpoints**: Ensure your backend has corresponding dev/prod endpoints
+5. **Testing**: Always test the prod build before releasing
+
+## Troubleshooting
+
+### Build Errors:
+- Ensure both `google-services.json` files are properly configured
+- Check that package names match between Firebase console and app configuration
+- Verify API URLs are accessible
+
+### Firebase Issues:
+- Confirm the package name in Firebase matches the variant (`com.vernu.sms.dev` for dev)
+- Ensure SHA-1 fingerprints are added to Firebase if using authentication 

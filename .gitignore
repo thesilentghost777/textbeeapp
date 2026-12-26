@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+# release signing values
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+/app/release/*
+
+*.apk
+
+# Firebase configuration files
+/app/src/dev/google-services.json
+/app/src/prod/google-services.json
+# Android Studio drops this file here and it ships inside the APK
+/app/src/main/assets/adi-registration.properties
+# signed build wizard output, for example app/prodStore/release/
+/app/dev*/
+/app/prod*/
+# keystores

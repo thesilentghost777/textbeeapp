@@ -1,0 +1,14 @@
+workflows:
+  tfs-sms-apk:
+    name: TFS SMS (TextBee) - APK
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      java: 21
+    scripts:
+      - name: Compiler l'APK signé
+        script: |
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleProdDirectRelease
+    artifacts:
+      - app/build/outputs/apk/**/*.apk

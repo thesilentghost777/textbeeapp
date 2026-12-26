@@ -1,0 +1,414 @@
+{
+  "project_info": {
+    "project_number": "612326229045",
+    "project_id": "tfsapikey",
+    "storage_bucket": "tfsapikey.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612326229045:android:ccfcf24cf3f3e2d1d69d7c",
+        "android_client_info": {
+          "package_name": "cm.garagefinder.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1V1qielqjmejO8xgN6TE3isCjs9L90GM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "612326229045-06kl40ekmqlpqrhg3a33u8037rliv1q7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "cm.garagefinder.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612326229045:android:60162e735aed2228d69d7c",
+        "android_client_info": {
+          "package_name": "cm.universe.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1V1qielqjmejO8xgN6TE3isCjs9L90GM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "612326229045-06kl40ekmqlpqrhg3a33u8037rliv1q7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "cm.garagefinder.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612326229045:android:527993283814043ad69d7c",
+        "android_client_info": {
+          "package_name": "com.aviszen.admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1V1qielqjmejO8xgN6TE3isCjs9L90GM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "612326229045-06kl40ekmqlpqrhg3a33u8037rliv1q7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "cm.garagefinder.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612326229045:android:18ea90876cf290add69d7c",
+        "android_client_info": {
+          "package_name": "com.easygestresto.kitchen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1V1qielqjmejO8xgN6TE3isCjs9L90GM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "612326229045-06kl40ekmqlpqrhg3a33u8037rliv1q7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "cm.garagefinder.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612326229045:android:bbb26807e7bccfb6d69d7c",
+        "android_client_info": {
+          "package_name": "com.easygestresto.server"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1V1qielqjmejO8xgN6TE3isCjs9L90GM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "612326229045-06kl40ekmqlpqrhg3a33u8037rliv1q7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "cm.garagefinder.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612326229045:android:c8d2ad92d5e0830ed69d7c",
+        "android_client_info": {
+          "package_name": "com.findhome.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1V1qielqjmejO8xgN6TE3isCjs9L90GM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "612326229045-06kl40ekmqlpqrhg3a33u8037rliv1q7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "cm.garagefinder.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612326229045:android:b5c62d8773788e29d69d7c",
+        "android_client_info": {
+          "package_name": "com.myora.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1V1qielqjmejO8xgN6TE3isCjs9L90GM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "612326229045-06kl40ekmqlpqrhg3a33u8037rliv1q7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "cm.garagefinder.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612326229045:android:f19137e99ff30ac8d69d7c",
+        "android_client_info": {
+          "package_name": "com.tfs237.easyfire"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1V1qielqjmejO8xgN6TE3isCjs9L90GM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "612326229045-06kl40ekmqlpqrhg3a33u8037rliv1q7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "cm.garagefinder.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612326229045:android:bc2479d14d4c7576d69d7c",
+        "android_client_info": {
+          "package_name": "com.tfs237.meet"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612326229045-8ksnetnv50dv22fr5nftu0mma1ei2naf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tfs237.meet",
+            "certificate_hash": "c1ccb83de05aa04b0744e9e2e34e7547c4324275"
+          }
+        },
+        {
+          "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1V1qielqjmejO8xgN6TE3isCjs9L90GM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "612326229045-06kl40ekmqlpqrhg3a33u8037rliv1q7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "cm.garagefinder.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612326229045:android:ea23e9b174188ac8d69d7c",
+        "android_client_info": {
+          "package_name": "com.universe.app237"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1V1qielqjmejO8xgN6TE3isCjs9L90GM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "612326229045-06kl40ekmqlpqrhg3a33u8037rliv1q7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "cm.garagefinder.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612326229045:android:07d5118590bedc75d69d7c",
+        "android_client_info": {
+          "package_name": "com.vernu.sms"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1V1qielqjmejO8xgN6TE3isCjs9L90GM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612326229045-2arnesropkjgcisngup7v4b0gvm48vae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "612326229045-06kl40ekmqlpqrhg3a33u8037rliv1q7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "cm.garagefinder.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
